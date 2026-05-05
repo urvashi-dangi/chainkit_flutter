@@ -2,6 +2,7 @@ name: chainkit_flutter
 description: A Flutter multi-chain utility toolkit for validating crypto addresses.
 version: 0.0.1
 repository: https://github.com/urvashi-dangi/chainkit_flutter.git
+license: MIT
 
 environment:
   sdk: ^3.5.4
