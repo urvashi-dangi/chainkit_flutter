@@ -4,7 +4,9 @@ import 'btc_validator.dart';
 import 'eth_validator.dart';
 import 'sol_validator.dart';
 
+/// Validates a cryptocurrency address for a specific chain.
 class AddressValidator {
+  /// Returns `true` when [address] matches the expected format for [chain].
   static bool validate({
     required String address,
     required ChainType chain,

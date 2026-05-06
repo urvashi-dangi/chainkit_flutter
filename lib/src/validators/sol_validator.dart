@@ -1,7 +1,16 @@
-class SolValidator {
-  static final _regex = RegExp(r'^[1-9A-HJ-NP-Za-km-z]{32,44}$');
+import 'package:bs58/bs58.dart';
 
+/// Validates Solana base58-encoded 32-byte public-key addresses.
+class SolValidator {
+  /// Returns `true` when [address] decodes to a 32-byte Solana public key.
   static bool isValid(String address) {
-    return _regex.hasMatch(address);
+    address = address.trim();
+
+    try {
+      final decoded = base58.decode(address);
+      return decoded.length == 32;
+    } catch (_) {
+      return false;
+    }
   }
 }

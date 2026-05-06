@@ -1,7 +1,8 @@
 name: chainkit_flutter
-description: A Flutter multi-chain utility toolkit for validating crypto addresses.
+description: A Flutter package for validating Bitcoin, Ethereum, Solana, and Binance cryptocurrency addresses.
 version: 0.0.1
 repository: https://github.com/urvashi-dangi/chainkit_flutter.git
+issue_tracker: https://github.com/urvashi-dangi/chainkit_flutter/issues
 license: MIT
 
 environment:
@@ -11,6 +12,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  crypto: ^3.0.3
+  convert: ^3.1.1
+  bs58: ^1.0.2
+  web3dart: ^3.0.2
+  bech32: ^0.2.2
 
 dev_dependencies:
   flutter_test:
@@ -59,4 +65,5 @@ topics:
   - flutter
   - blockchain
   - crypto
+  - cryptocurrency
   - web3
